@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BakeFlow Case Study</title>
+<meta name="description" content="BakeFlow product design case study by Elamaran N G: a bakery business management platform connecting the customer website and table QR, owner dashboard, POS and kitchen display through one shared order record.">
+<meta name="author" content="Elamaran N G">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BakeFlow · Product Design Case Study">
+<meta property="og:description" content="BakeFlow product design case study by Elamaran N G: a bakery business management platform connecting the customer website and table QR, owner dashboard, POS and kitchen display through one shared order record.">
+<meta property="og:image" content="assets/images/hero-bakery-1536.webp">
+<meta name="theme-color" content="#F7F5F1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/images/hero-bakery-960.webp" as="image" imagesrcset="assets/images/hero-bakery-960.webp 960w, assets/images/hero-bakery-1536.webp 1536w" imagesizes="(min-width:981px) 760px, 100vw">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav"><b>BakeFlow</b><nav aria-label="Sections"><a href="#c1">Overview</a><a href="#c2">Context</a><a href="#solution">Solution</a><a href="#c3">Research</a><a href="#c4">People</a><a href="#c5">Process</a><a href="#c6">System</a><a href="#c11">Design system</a><a href="#c7">Decisions</a><a href="#c8">Interfaces</a><a href="#c9">Responsive</a><a href="#c10">Prototype</a><a href="#validation">Validation</a><a href="#c12">Next steps</a></nav></header>
+
+<!-- 1 HOOK -->
+<section class="band" id="c1"><div class="wrap">
+<div class="hero">
+<div class="rv">
+<p class="lab">Product Design Case Study</p>
+<h1 class="brand" style="margin-top:18px"><span class="lock"><svg class="hat" viewBox="0 0 120 112" aria-hidden="true">
+<path d="M30 70C14 69 4 58 4 45c0-15 12-26 27-25 4-11 15-18 27-18 10 0 19 5 24 13 3-1 6-2 10-2 15 0 26 12 26 26 0 14-10 25-24 27" fill="#fff" stroke="#713F2D" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M44 26c-3 6-3 14 1 21M74 22c4 6 5 15 2 23M98 38c1 6-1 12-5 16" fill="none" stroke="#E8D6C5" stroke-width="3" stroke-linecap="round"/>
+<path d="M30 66v31c0 3 2 5 5 5h56c3 0 5-2 5-5V66" fill="#fff" stroke="#713F2D" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M30 84h66" stroke="#713F2D" stroke-width="2.6"/>
+<path d="M47 86v14M63 86v14M79 86v14" stroke="#E8D6C5" stroke-width="2.4" stroke-linecap="round"/>
+</svg><span class="wm" aria-label="BakeFlow">Bake<i>Flow</i></span></span></h1>
+<p class="subbrand">Cream &amp; Crumb · sample bakery</p>
+<p class="tag1">One order. Four interfaces. One source of truth.</p>
+<p class="lead" style="margin-top:14px">A connected bakery management system for small and medium retail bakeries in India. One shared order record links the website and table QR, the owner dashboard, the POS and the kitchen display.</p>
+<a class="cue" href="#c2" aria-label="Scroll to the case study"><span class="ring" aria-hidden="true"><i></i></span><span class="ct">Scroll to explore</span></a>
+</div>
+<div class="stage stage2" id="stage" aria-label="Bakery photograph with the BakeFlow customer website on a phone"><div class="mat" aria-hidden="true"></div><span class="fline" aria-hidden="true"></span><div class="bg"><img src="assets/images/hero-bakery-1536.webp" srcset="assets/images/hero-bakery-960.webp 960w, assets/images/hero-bakery-1536.webp 1536w" sizes="(min-width:981px) 760px, 100vw" alt="Warm bakery interior with bread shelves and a cake display" width="1536" height="1024" fetchpriority="high" decoding="async"></div><div class="showcase" role="list" aria-label="The four BakeFlow interfaces"><figure class="dv sc sc1" role="listitem"><div class="ph sh"><div><img src="assets/images/UI-RW-M-Home.webp" alt="Customer website on a phone"></div></div><figcaption>Website</figcaption></figure><figure class="dv sc sc2" role="listitem"><div class="lap sh"><div class="scr"><div><img src="assets/images/UI-DSH-01-Overview.webp" alt="Owner and manager dashboard"></div></div><div class="base"></div></div><figcaption>Dashboard</figcaption></figure><figure class="dv sc sc3" role="listitem"><div class="tab sh"><div><img src="assets/images/UI-POS-01-Sell.webp" alt="POS sell screen on a tablet"></div></div><figcaption>POS</figcaption></figure><figure class="dv sc sc4" role="listitem"><div class="kd sh"><div class="scr"><div><img src="assets/images/UI-KIT-01-Queue.webp" alt="Kitchen display queue"></div></div><div class="st"></div></div><figcaption>Kitchen display</figcaption></figure></div></div></div>
+<div class="pintro rv">
+<div class="pi-head"><div><h2 class="pi-title">BakeFlow</h2><p class="pi-sub">Product Design Case Study</p></div><p class="pi-desc">Bakery Business Management Platform</p></div>
+<dl class="pi-meta"><div><dt>Designer</dt><dd>Elamaran N G</dd></div><div><dt>Role</dt><dd>Product Designer</dd></div><div><dt>Category</dt><dd>B2B SaaS · Business Management System</dd></div><div><dt>Project</dt><dd>End-to-end Product Design</dd></div><div><dt>Duration</dt><dd>1 Week</dd></div></dl>
+</div>
+<div class="brief rv">
+<div><h4>Problem</h4><p>In the practice scenario, orders arrive by many channels and get lost between counter and kitchen; UPI is uncertain; totals don't match.</p></div>
+<div><h4>Users</h4><p>Owners, managers, cashiers and kitchen staff in retail bakeries, plus the customers who order from them.</p></div>
+<div><h4>Context (assumed)</h4><p>Independent single-branch bakeries selling display items alongside cakes and bulk orders.</p></div>
+<div><h4>Vision</h4><p>Every order captured once and followed to the kitchen, the counter and day-end closing, with money states nobody has to guess.</p></div>
+</div>
+<details class="rv"><summary>Full project brief</summary><div class="body scroll"><table class="t">
+<tr><th>Interfaces</th><td>Website (desktop, tablet, mobile) + table QR (phone) · Dashboard (desktop, tablet, mobile; Owner, Manager and Cashier views) · POS (tablet, landscape and portrait) · Kitchen display (1280 × 800)</td></tr>
+<tr><th>Scope delivered</th><td>Research kit and field guide; requirements (9 Must, with acceptance criteria); personas and journeys; information architecture; three detailed user flows; 96 low-fidelity wireframe boards; design system; 134 high-fidelity UI boards; responsive layouts; UPI payment states; a 9-journey prototype with 3 stateful simulators</td></tr>
+<tr><th>Role</th><td>Elamaran N G — Product Designer. The project involved research planning, scenario-based analysis, information architecture, interaction design, UI design, responsive design and prototyping.</td></tr>
+<tr><th>Duration</th><td>1 week (2026)</td></tr>
+<tr><th>Research limits</th><td>Real bakery visits deferred; analysis used a practice scenario describing one bakery. Personas are working personas. UPI simulated, with no gateway. No business metrics measured. Recipe quantities and costs are placeholders. All bakery, staff and customer names are fictional.</td></tr>
+</table></div></details>
+<div class="pills" style="margin-top:20px"><span class="pill">Built · screens</span><span class="pill si">Simulated · payments</span><span class="pill as">Fictional sample data in all screens</span></div>
+</div></section>
+
+<!-- 2 CONTEXT -->
+<section class="band off" id="c2"><div class="wrap">
+<div class="chead rv"><div><div class="n"><b>Context</b><i></i></div><h2>Five ways in, no single place to look.</h2></div><p class="lead">In a typical independent bakery, nothing connects the order, the kitchen and the money. Each pain point below is a working assumption to confirm in bakery visits.</p></div>
+<div class="trio">
+<figure class="rv"><div class="slot"><img src="assets/images/problem_scattered_order.webp" alt="Bakery worker checking an order on a tablet beside bread and a receipt printer" loading="lazy"></div><figcaption><b>Scattered orders</b><span>Counter, phone, WhatsApp, Instagram and delivery apps, each living somewhere different.</span></figcaption></figure>
+<figure class="rv d1"><div class="slot"><img src="assets/images/problem_manual_tracking.webp" alt="Handwritten order slips pinned to a numbered board" loading="lazy"></div><figcaption><b>Manual tracking</b><span>Slips copied to a kitchen whiteboard; reference photos that never reach the baker.</span></figcaption></figure>
+<figure class="rv d2"><div class="slot"><img src="assets/images/problem_payment_counter.webp" alt="A hand holding a phone in a shop aisle" loading="lazy"></div><figcaption><b>Payment confusion</b><span>A “Success” screen, a silent sound box, and day-end totals that don't match.</span></figcaption></figure>
+</div>
+<div class="asis rv">
+<div><h3>As-is: five channels, four places</h3><p class="small" style="margin-top:8px">How orders moved in the scenario before BakeFlow.</p><div class="pills" style="margin-top:16px"><span class="pill syn">Working scenario</span></div></div>
+<div>
+<div class="flow">
+<div class="chs"><span>Counter</span><span>Phone call</span><span>WhatsApp</span><span>Instagram</span><span>Delivery app</span></div>
+<svg viewBox="0 0 60 260" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#C9BFB1" stroke-width="1.5"><path d="M0 26C30 26 30 32 60 32"/><path d="M0 78C30 78 30 96 60 96"/><path d="M0 130C30 130 30 96 60 96"/><path d="M0 182C30 182 30 96 60 96"/><path d="M0 234C30 234 30 160 60 160"/><path d="M0 26C30 26 30 224 60 224" stroke-dasharray="3 4"/></g></svg>
+<div class="pls"><span>Paper order pad</span><span>Owner's phone</span><span>Separate tablet</span><span>Kitchen whiteboard</span></div>
+</div>
+<div class="breaks"><span>Orders lost between counter and kitchen</span><span>Cake reference photos not reaching the baker</span><span>Cashier unsure whether UPI arrived</span><span>Day-end totals that don't match</span></div>
+</div></div>
+</div></section>
+
+
+<!-- SOLUTION -->
+<section class="band" id="solution"><div class="wrap">
+<div class="chead rv"><div><div class="n"><b>Solution</b><i></i></div><h2>One order record that every role works from.</h2></div><p class="lead">BakeFlow answers each problem with a connected step. The improvements below are what the design is meant to achieve, not measured results.</p></div>
+<div class="chain rv" aria-label="BakeFlow workflow"><span>Orders from every channel</span><i>→</i><span class="core2">Shared order record</span><i>→</i><span>Owner and manager accept</span><i>→</i><span>Kitchen prepares</span><i>→</i><span>POS bills and confirms payment</span><i>→</i><span>Stock updates</span><i>→</i><span>Reports and closing</span></div>
+<div class="solhead"><span>Problem</span><span></span><span>BakeFlow solution</span><span></span><span>Expected workflow improvement</span></div>
+<div class="solrows rv">
+<div class="solrow"><div><h4>Orders in many places</h4><p>Counter, phone, chat and delivery apps, each kept somewhere different.</p></div><div class="ar">→</div><div><h4>One order record for every channel</h4><p>Every order is captured once and tagged with its source; remote orders are entered by staff.</p></div><div class="ar">→</div><div class="exp"><span class="k">Expected</span>No order lives only on a pad or a phone.</div></div>
+<div class="solrow"><div><h4>Approvals wait for the owner</h4><p>Remote orders and approvals sit on one person's phone.</p></div><div class="ar">→</div><div><h4>Accept orders from the dashboard or phone</h4><p>Owners and managers review and accept table QR orders (approved) and website orders (provisional).</p></div><div class="ar">→</div><div class="exp"><span class="k">Expected</span>Acceptance doesn't depend on being in the shop.</div></div>
+<div class="solrow"><div><h4>Uncertain UPI at the counter</h4><p>A “Success” screen can't be checked during a rush.</p></div><div class="ar">→</div><div><h4>POS billing with explicit payment states</h4><p>Unconfirmed UPI never counts; goods are handed over only after cash or confirmed UPI.</p></div><div class="ar">→</div><div class="exp"><span class="k">Expected</span>Fewer handover disputes and clearer day-end totals.</div></div>
+<div class="solrow"><div><h4>Kitchen hears about orders late</h4><p>Slips and reference photos don't reach the baker in time.</p></div><div class="ar">→</div><div><h4>Kitchen display with status updates</h4><p>Orders arrive sorted by due time with photos; the kitchen marks Ready and the counter sees it.</p></div><div class="ar">→</div><div class="exp"><span class="k">Expected</span>The baker sees what's due, and when, without a phone call.</div></div>
+<div class="solrow"><div><h4>Stock checked on paper</h4><p>Ingredient and display stock counted separately, by hand.</p></div><div class="ar">→</div><div><h4>Finished goods and raw materials, kept separate</h4><p>A sale reduces finished goods; ingredients are deducted when a batch is completed.</p></div><div class="ar">→</div><div class="exp"><span class="k">Expected</span>Stock counts that follow how a bakery bakes.</div></div>
+<div class="solrow"><div><h4>Totals that don't match</h4><p>Day-end differences with no record of why.</p></div><div class="ar">→</div><div><h4>Reports and day-end closing</h4><p>Expected versus counted cash and confirmed UPI, with a reason for every difference.</p></div><div class="ar">→</div><div class="exp"><span class="k">Expected</span>Differences are explained, not just noticed.</div></div>
+</div>
+<div class="pills rv" style="margin-top:16px"><span class="pill">Built · design</span><span class="pill as">Expected improvements · not yet validated</span></div>
+</div></section>
+
+<!-- 3 RESEARCH -->
+<section class="band off" id="c3"><div class="wrap">
+<div class="chead rv"><div><div class="n"><b>Research</b><i></i></div><h2>What I studied, and what I haven't yet.</h2></div><p class="lead">I prepared a field research kit. Bakery visits were deferred, so I worked from a practice scenario covering four operational roles: owner, manager, cashier and kitchen staff. Owner, manager and cashier became the three primary working personas; kitchen staff is represented through the kitchen workflow and interface. What came out of it are working assumptions, ready to test.</p></div>
+<div class="res">
+<div class="rv"><p style="font-size:19px;line-height:1.5;color:var(--ink2)">A field-ready research kit, one bakery scenario worked through in detail, and a clear list of what to study next.</p><p class="small" style="margin-top:14px">Visiting one or two bakeries is the first next step.</p>
+<div class="meter" aria-hidden="true"><i style="flex:4;background:#1E1E1C"></i><i style="flex:4;background:#8D74B3"></i><i style="flex:3;background:repeating-linear-gradient(90deg,#E2A59F 0 6px,transparent 6px 10px)"></i></div><p class="cap">Evidence mix: built, working assumptions, still to research</p></div>
+<div class="ledger">
+<div class="rv"><span class="pill">Built</span><span class="big">4</span><span class="small">research tools prepared (actual work)</span><ul><li>Research objectives</li><li>Interview guides for four roles, English and Tamil</li><li>Observation checklist</li><li>Competitor framework</li></ul></div>
+<div class="rv d1"><span class="pill syn">Working scenario</span><span class="big">1</span><span class="small">practice scenario analysed</span><ul><li>Workflows structured</li><li>Facts separated from assumptions</li><li>Testable requirements written</li><li>Assumptions kept labelled</li></ul></div>
+<div class="rv d2"><span class="pill mi">Next</span><span class="big">3</span><span class="small">studies planned next</span><ul><li>Field visits to real bakeries</li><li>Hands-on competitor trials</li><li>Usability tests</li></ul></div>
+</div></div>
+
+<div class="rsub rv"><h3>Qualitative research</h3><p class="small">Operational scenarios for each role, drawn from the practice scenario.</p>
+<div class="qroles">
+<div><div class="qh"><span class="qi">O</span><div><b>Bakery owner</b><small>Pain points</small></div></div><dl><dt>Pain point</dt><dd>Remote orders and approvals wait on one person's phone.</dd><dt>Behaviour</dt><dd>Runs orders through WhatsApp, Instagram and calls, often away from the shop.</dd><dt>Expects</dt><dd>To see and approve everything from a phone.</dd></dl></div>
+<div><div class="qh"><span class="qi">M</span><div><b>Manager</b><small>Responsibilities</small></div></div><dl><dt>Responsibility</dt><dd>Carries orders from counter to kitchen and closes the day.</dd><dt>Behaviour</dt><dd>Copies orders to a whiteboard and notebook; reconciles with a calculator.</dd><dt>Expects</dt><dd>To enter an order once and trust it arrives.</dd></dl></div>
+<div><div class="qh"><span class="qi">C</span><div><b>Cashier</b><small>Challenges</small></div></div><dl><dt>Challenge</dt><dd>UPI “Success” screens can't be checked during the evening rush.</dd><dt>Behaviour</dt><dd>Confirms payment by listening for the sound box.</dd><dt>Expects</dt><dd>To know a payment is real before handing over.</dd></dl></div>
+<div><div class="qh"><span class="qi">K</span><div><b>Kitchen staff</b><small>Workflow difficulties</small></div></div><dl><dt>Difficulty</dt><dd>Reference photos missed, cakes announced late, “ready” calls unheard.</dd><dt>Behaviour</dt><dd>Display items and custom cakes share one baker, one oven and one whiteboard.</dd><dt>Expects</dt><dd>To hear about custom cakes early.</dd></dl></div>
+</div>
+<div class="qthemes">
+<div><b>Order management</b><span>Orders missed across five channels.</span></div>
+<div><b>Communication gaps</b><span>Three people describe the same production decision differently.</span></div>
+<div><b>Payment confirmation</b><span>UPI that can't be verified at the counter.</span></div>
+<div><b>Daily operations</b><span>Day-end totals that don't match; stock checked weekly in a notebook.</span></div>
+</div></div>
+<div class="rsub rv"><h3>Operational challenges and measurement plan</h3><p class="small">The six tasks most likely to cause friction, and what a first study should measure and observe for each.</p>
+<div class="mplan">
+<div><span class="mn">01</span><h4>Order creation</h4><dl><dt>Friction to investigate</dt><dd>Details re-copied from calls and chats; pickup time left out.</dd><dt>What to measure</dt><dd>Time to create an order; required fields missed.</dd><dt>What to observe in testing</dt><dd>Where staff hesitate and which fields they skip.</dd></dl></div>
+<div><span class="mn">02</span><h4>Order tracking</h4><dl><dt>Friction to investigate</dt><dd>Status unclear between counter and kitchen.</dd><dt>What to measure</dt><dd>Whether the shown status matches reality at spot checks.</dd><dt>What to observe in testing</dt><dd>Which status labels are misread.</dd></dl></div>
+<div><span class="mn">03</span><h4>Payment recording</h4><dl><dt>Friction to investigate</dt><dd>UPI success screens that can't be checked.</dd><dt>What to measure</dt><dd>Time to confirm a UPI payment; unconfirmed UPI at closing.</dd><dt>What to observe in testing</dt><dd>How staff check the bakery's UPI app today.</dd></dl></div>
+<div><span class="mn">04</span><h4>Order handover</h4><dl><dt>Friction to investigate</dt><dd>Goods handed over before payment is confirmed.</dd><dt>What to measure</dt><dd>Handovers before confirmation; time at pickup.</dd><dt>What to observe in testing</dt><dd>Whether “Do not hand over” is noticed in a rush.</dd></dl></div>
+<div><span class="mn">05</span><h4>Inventory updates</h4><dl><dt>Friction to investigate</dt><dd>Stock counted weekly, by hand.</dd><dt>What to measure</dt><dd>Gap between recorded and counted stock; time to log wastage.</dd><dt>What to observe in testing</dt><dd>Whether deduction at batch completion matches how staff think.</dd></dl></div>
+<div><span class="mn">06</span><h4>Production workflow</h4><dl><dt>Friction to investigate</dt><dd>The day's plan lives in three people's heads.</dd><dt>What to measure</dt><dd>Batches completed on time; shortages flagged before the rush.</dd><dt>What to observe in testing</dt><dd>How the kitchen plans display quantities.</dd></dl></div>
+</div></div>
+<div class="rsub rv" id="competitors"><h3>Competitor analysis</h3><p class="small">Three food-service platforms relevant to the Indian market, compared on the capabilities that matter to a bakery. Each card ends with a design opportunity for BakeFlow, not a claim about what the competitor lacks.</p>
+<div class="kcards">
+<article class="kcard"><header><h4>Petpooja</h4><a class="kurl" href="https://www.petpooja.com/poss" target="_blank" rel="noopener">www.petpooja.com</a></header><p class="kwhat">A restaurant POS and billing system with inventory, online order management, a kitchen display and QR ordering.</p><div class="kblk"><h5>Strengths</h5><ul><li>Counter-to-kitchen loop in one product: billing, a kitchen display and order status updates</li><li>Inventory with low-stock alerts</li><li>Online orders and QR ordering alongside counter billing</li><li>Reports and analytics</li></ul></div><div class="kblk"><h5>What BakeFlow can learn</h5><p>A kitchen display that pushes status back to the counter is a standard expectation, so BakeFlow’s one-tap Ready reaching the counter should feel just as immediate.</p></div><div class="kopp"><h5>Design opportunity for BakeFlow</h5><p>Show order status and payment status side by side, so a ready order is never handed over before payment is confirmed.</p></div><p class="ksrc">Sources: <a href="https://www.petpooja.com/poss" target="_blank" rel="noopener">POS</a> · <a href="https://www.petpooja.com/poss/kitchen-display-system" target="_blank" rel="noopener">Kitchen display</a> · <a href="https://www.petpooja.com/poss/restaurant-inventory-management-software" target="_blank" rel="noopener">Inventory</a> · <a href="https://www.petpooja.com/poss/scan-and-order" target="_blank" rel="noopener">Scan and order</a> · <a href="https://www.petpooja.com/poss/restaurant-website" target="_blank" rel="noopener">Restaurant website</a></p></article>
+<article class="kcard"><header><h4>GoFrugal</h4><a class="kurl" href="https://www.gofrugal.com/restaurant/restaurant-pos-software/" target="_blank" rel="noopener">www.gofrugal.com</a></header><p class="kwhat">A restaurant POS with inventory, recipe, production and food-cost management.</p><div class="kblk"><h5>Strengths</h5><ul><li>Inventory and waste management</li><li>Recipe and menu engineering, with bill of materials (BOM)</li><li>Production planning</li><li>Food cost management</li></ul></div><div class="kblk"><h5>What BakeFlow can learn</h5><p>Recipe- and BOM-based production is how food businesses control cost, which supports BakeFlow’s choice to deduct ingredients when a batch is completed.</p></div><div class="kopp"><h5>Design opportunity for BakeFlow</h5><p>Keep recipes, batches and wastage simple enough for a single-branch bakery to run during the morning bake, without a back-office specialist.</p></div><p class="ksrc">Sources: <a href="https://www.gofrugal.com/restaurant/restaurant-pos-software/" target="_blank" rel="noopener">Restaurant POS</a> · <a href="https://www.gofrugal.com/restaurant/features/" target="_blank" rel="noopener">Features</a> · <a href="https://www.gofrugal.com/restaurant/kitchen-display-system.html" target="_blank" rel="noopener">Kitchen display</a> · <a href="https://www.gofrugal.com/restaurant/ordering/online-food-ordering-system.html" target="_blank" rel="noopener">Online ordering</a> · <a href="https://www.gofrugal.com/restaurant/reports.html" target="_blank" rel="noopener">Reports</a></p></article>
+<article class="kcard"><header><h4>Restroworks</h4><a class="kurl" href="https://www.restroworks.com/" target="_blank" rel="noopener">www.restroworks.com</a></header><p class="kwhat">A restaurant management platform covering POS, kitchen, inventory, ordering channels and analytics, with bakery-related operational solutions.</p><div class="kblk"><h5>Strengths</h5><ul><li>Broad scope: POS, kitchen display and kitchen production planning</li><li>Inventory and recipe management</li><li>QR ordering and website ordering</li><li>Analytics and reporting, plus bakery-related solutions</li></ul></div><div class="kblk"><h5>What BakeFlow can learn</h5><p>One platform from ordering channels to kitchen to reports is the established model, which validates BakeFlow’s single shared order record across four interfaces.</p></div><div class="kopp"><h5>Design opportunity for BakeFlow</h5><p>Design around small bakery moments: custom cakes with reference photos, advances and balances, and display items baked in batches.</p></div><p class="ksrc">Sources: <a href="https://www.restroworks.com/" target="_blank" rel="noopener">Platform</a> · <a href="https://www.restroworks.com/restaurant-pos-system/" target="_blank" rel="noopener">Restaurant POS</a> · <a href="https://www.restroworks.com/llm-info/" target="_blank" rel="noopener">Product information</a></p></article>
+</div>
+<div class="kmat"><table><thead><tr><th>Capability</th><th>Petpooja</th><th>GoFrugal</th><th>Restroworks</th><th>BakeFlow</th></tr></thead><tbody><tr><th>POS and billing</th><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td></tr><tr><th>Kitchen display</th><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td></tr><tr><th>Inventory</th><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td></tr><tr><th>Recipes and BOM</th><td><span class=n aria-label='Not listed'>–</span></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td></tr><tr><th>Production planning</th><td><span class=n aria-label='Not listed'>–</span></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td></tr><tr><th>QR ordering</th><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td></tr><tr><th>Online or website ordering</th><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td></tr><tr><th>Reports and analytics</th><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td><td><i class="y" aria-label="Listed">●</i></td></tr></tbody></table></div><p class="cap">● covered in the official pages linked above. – means not covered in those pages, not that the product lacks it.</p><p class="cap">BakeFlow capabilities represent the designed prototype scope, not a deployed or production-ready implementation.</p>
+<div class="dims"><div class="h"><span>Benchmark dimension</span><span>BakeFlow approach</span></div>
+<div><b>Order management</b><span>One record for every channel, with source and two statuses</span></div>
+<div><b>POS and billing</b><span>Rush-hour tiles, Veg and Egg marks, cash with change</span></div>
+<div><b>Kitchen workflow</b><span>Queue by due time, reference photos, one-tap Ready, batches</span></div>
+<div><b>Inventory</b><span>Raw materials and finished goods separate; batch-completion deduction</span></div>
+<div><b>Multi-channel ordering</b><span>Website, table QR, counter; phone and chat entered by staff; imports are Good to have</span></div>
+<div><b>Payment handling</b><span>Explicit UPI states; no handover until confirmed (simulated)</span></div>
+<div><b>Reporting</b><span>Owner overview, sales reports, day-end closing with reasons</span></div>
+<div><b>Ease of use</b><span>Role-specific views for owner, manager, cashier and kitchen</span></div>
+</div>
+<p class="small" style="margin-top:28px;font-weight:600;color:var(--ink)">Opportunities to check against competitors</p>
+<div class="opps"><div><b>1</b>Order status and payment status shown separately everywhere</div><div><b>2</b>Handover blocked until UPI is confirmed; screenshots never count</div><div><b>3</b>Accept before the kitchen, with routing by item type</div><div><b>4</b>Two stock types, with deduction at batch completion</div><div><b>5</b>Interfaces shaped for each bakery role</div></div>
+</div>
+</div></section>
+
+<!-- 4 PEOPLE -->
+<section class="band" id="c4"><div class="wrap">
+<div class="chead rv"><div><div class="n"><b>People</b><i></i></div><h2>Three roles, one counter, very different hands.</h2></div><div><p class="lead">Role-based working personas focused on goals, frustrations and day-to-day operational needs.</p><p class="cap">Portraits are illustrative photographs.</p></div></div>
+
+<article class="prof rv"><div class="pic"><div class="slot"><img src="assets/images/owner_on_phone_shop_persona.webp" alt="Bakery owner checking a phone at the counter (illustrative photo)" loading="lazy"></div><div class="inset ph sh"><div><img src="assets/images/UI-RD-M-Accept.webp" alt="Accept orders on the owner's phone" loading="lazy"></div></div></div>
+<div><p class="lab">Role · Bakery owner</p><h3>The Stretched Owner</h3><p class="ctx">Runs the business, often away from the shop, on the phone.</p>
+<dl class="facts"><div><dt>Goals</dt><dd>Don't miss orders; less waste; less to manage alone</dd></div><div><dt>Frustrations</dt><dd>Too many channels; messages missed; month-end accounts</dd></div><div><dt>Needs</dt><dd>See and approve everything from a phone</dd></div><div><dt>Behaviour</dt><dd>Runs orders through WhatsApp, Instagram and calls; checks in from outside the shop</dd></div></dl>
+<details><summary>Context and BakeFlow answer</summary><div class="body">Main job: remote orders, cake quotes, display quantities, suppliers and money. Tools today: WhatsApp, Instagram, phone, order pad. BakeFlow answer: a mobile dashboard with remote acceptance and UPI confirmation.</div></details></div></article>
+
+<article class="prof r rv"><div class="pic"><div class="slot"><img src="assets/images/persona_manager.webp" alt="Bakery manager holding a tablet in the shop (illustrative photo)" loading="lazy" style="object-position:center top"></div><div class="inset wide lap sh"><div class="scr"><div><img src="assets/images/UI-D-Orders.webp" alt="Orders from every channel" loading="lazy"></div></div><div class="base"></div></div></div>
+<div><p class="lab">Role · Bakery manager</p><h3>The Go-Between Manager</h3><p class="ctx">Carries orders from counter to kitchen and closes the day.</p>
+<dl class="facts"><div><dt>Goals</dt><dd>Orders to the kitchen on time; accounts that match</dd></div><div><dt>Frustrations</dt><dd>Slips not copied; instructions not heard; gaps at closing</dd></div><div><dt>Needs</dt><dd>Enter an order once and trust it arrives</dd></div><div><dt>Behaviour</dt><dd>Copies orders to a whiteboard and notebook; reconciles with a calculator</dd></div></dl>
+<details><summary>Context and BakeFlow answer</summary><div class="body">Works between the counter, the kitchen and errands. Tools today: whiteboard, notebook, calculator, billing report, phone. BakeFlow answer: one order record replaces copying; closing differences need a reason.</div></details></div></article>
+
+<article class="prof rv"><div class="pic"><div class="slot"><img src="assets/images/persona_cashier.webp" alt="Cashier at a POS terminal at a bakery counter (illustrative photo)" loading="lazy"></div><div class="inset wide shot sh" style="width:56%"><img src="assets/images/crop-UPI-Awaiting.webp" alt="POS: do not hand over" loading="lazy"></div></div>
+<div><p class="lab">Role · Cashier</p><h3>The Overloaded Cashier</h3><p class="ctx">Bills, takes payments and answers every channel at one crowded counter.</p>
+<dl class="facts"><div><dt>Goals</dt><dd>Bill quickly and correctly; not be blamed for missing money</dd></div><div><dt>Frustrations</dt><dd>Uncertain UPI; screenshots that can't be checked</dd></div><div><dt>Needs</dt><dd>A clear payment state and one place for all orders</dd></div><div><dt>Behaviour</dt><dd>Listens for the sound box to confirm UPI; juggles a delivery tablet and a bill book</dd></div></dl>
+<details><summary>Context and BakeFlow answer</summary><div class="body">Noisy counter with an evening rush. Tools today: billing machine, UPI QR, sound box, delivery tablet, carbon-copy pad, bill book. BakeFlow answer: “Awaiting confirmation” and “Do not hand over” shown clearly; ready-made items go to counter packing.</div></details></div></article>
+
+
+
+<div class="rv" style="margin-top:72px"><h3>Customer types</h3><p class="small" style="margin-top:6px">Four customer types, modelled as working assumptions.</p>
+<div class="cust"><div><b>Quick walk-in</b>Wants a fast, accurate purchase. Waiting for payment confirmation adds time, so confirmation must be quick.</div><div><b>Remote orderer</b>Wants to order without visiting and trust it will be ready.</div><div><b>Custom-cake planner</b>Wants the right cake at the right time, with details intact.</div><div><b>Delivery-app customer</b>Wants food on time. Delivery-app integration is Good to have, pending feasibility.</div></div>
+</div>
+</div></section>
+
+<!-- 5 PROCESS + JOURNEY -->
+<section class="band off" id="c5"><div class="wrap">
+<div class="chead rv"><div><div class="n"><b>Process</b><i></i></div><h2>From a messy counter to a connected system, in seven stages.</h2></div><p class="lead">Approval-gated stages, each closed with written decisions. Midway, scope widened from a core of order, kitchen and payment to the complete product, and every change was recorded as an amendment.</p></div>
+<div class="stagesline rv" id="stagesline"><div class="fill"></div>
+<div class="stg"><em>01</em><b>Discovery</b>Product direction, four interfaces</div>
+<div class="stg"><em>02</em><b>Workflows and requirements</b>Research kit, scenario analysis, nine Must requirements</div>
+<div class="stg"><em>03</em><b>Personas and journeys</b>Three role personas, three journeys, six moments</div>
+<div class="stg"><em>04</em><b>Information architecture</b>Sitemap, navigation, role access, data objects</div>
+<div class="stg am"><em>05 · scope amended</em><b>User flows</b>Custom cake, rush hour, outage, day-end closing</div>
+<div class="stg"><em>06</em><b>Wireframes</b>96 low-fidelity boards, audited</div>
+<div class="stg"><em>07</em><b>UI</b>Design system and 134 high-fidelity UI boards (92 first, then responsive and UPI states); prototype journeys and simulators built on top</div>
+</div>
+<div class="prio rv">
+<div class="must"><h4>Must have <small>MVP core</small></h4><ul>
+<li>One order record for every channel</li><li>Required order fields, exact pickup time</li><li>Reference photo reaches the kitchen</li><li>Kitchen queue sorted by due time</li><li>Kitchen marks Ready; counter sees it</li><li>Order status separate from payment</li><li>Basic POS billing</li><li>UPI confirmation; no handover until paid</li><li>Advances and balances tied to the order</li></ul></div>
+<div><h4>Should have</h4><ul><li>Next-day orders visible by an evening cut-off</li><li>Billing speed aids: frequent items, Veg and Egg marks, edit before paying</li></ul></div>
+<div><h4>Good to have</h4><ul><li>Delivery-app order import</li><li>Automatic UPI confirmation from a provider</li><li>WhatsApp and Instagram order import</li></ul><p class="cap">All third-party integrations stay Good to have until feasibility is checked.</p></div>
+<div><h4>Not in current scope</h4><ul><li class="stack">AI forecasting and reviews management<small>Phase 2 · see Future AI opportunities below</small></li></ul></div>
+</div>
+<div class="amend rv">After the scope amendment, these were added to the design scope: outage paper bills, day-end closing, production plan, finished goods, wastage, raw materials, owner summary, purchase log, customer order status, custom-cake requests, recipes and costing, table QR and reports.</div>
+<div class="futai rv"><div class="fh"><span class="ft">Future scope · not in the current product</span><h3>Future AI opportunities</h3><p>Ideas for later phases. None of these are designed or built in the current prototype.</p></div>
+<div class="fcards">
+<div><span class="fn">01</span><h4>AI forecasting</h4><ul><li>Predict upcoming order demand</li><li>Identify popular products</li><li>Forecast ingredient requirements</li><li>Help bakery owners plan inventory</li></ul></div>
+<div><span class="fn">02</span><h4>AI reviews management</h4><ul><li>Analyse customer reviews</li><li>Identify recurring customer complaints</li><li>Summarise customer sentiment</li><li>Suggest operational improvements</li></ul></div>
+<div><span class="fn">03</span><h4>AI-assisted operations</h4><ul><li>Smart order insights</li><li>Intelligent inventory alerts</li><li>Operational recommendations</li><li>Reduce repetitive manual work</li></ul></div>
+</div></div>
+<div class="pills rv" style="margin-top:16px"><span class="pill">Built · stage documents</span><span class="pill ok">Approved · decisions</span><span class="pill re">Retrospective framing · Double Diamond</span></div>
+
+<div class="chead rv" style="margin-top:clamp(64px,8vw,104px);margin-bottom:28px"><div><h3 style="font-size:clamp(24px,2.4vw,32px)">From 96 wireframe boards to 134 high-fidelity UI boards</h3><p class="small" style="margin-top:6px">Drag to compare order tracking, wireframe and final UI.</p></div></div>
+<div class="ba rv" id="ba"><img src="assets/images/UI-W-Tracking.webp" alt="Final order tracking UI" loading="lazy"><img class="top" src="assets/images/W-Tracking.webp" alt="Order tracking wireframe" loading="lazy"><div class="bar"></div><span class="lb" style="left:14px">UI</span><span class="lb" style="right:14px">Wireframe</span><input type="range" min="0" max="100" value="50" aria-label="Compare wireframe and UI"></div>
+<p class="cap">Website · order tracking</p>
+<div class="wfpairs rv">
+<figure class="wfp" style="margin:0"><div class="shot"><img src="assets/images/POS-UPI-Awaiting.webp" alt="POS UPI awaiting wireframe" loading="lazy"></div><span class="ar">→</span><div class="shot"><img src="assets/images/UI-POS-UPI-Awaiting.webp" alt="POS UPI awaiting final UI" loading="lazy"></div><figcaption>POS · awaiting UPI confirmation</figcaption></figure>
+<figure class="wfp" style="margin:0"><div class="shot"><img src="assets/images/Kitchen-Queue.webp" alt="Kitchen queue wireframe" loading="lazy"></div><span class="ar">→</span><div class="shot"><img src="assets/images/UI-KIT-01-Queue.webp" alt="Kitchen queue final UI" loading="lazy"></div><figcaption>Kitchen display · queue</figcaption></figure>
+</div>
+
+<div class="jwrap" id="journey">
+<div class="jtop rv"><div><p class="lab">Customer journey</p><h3 style="font-size:clamp(24px,2.4vw,32px);margin-top:6px">Follow one table QR order.</h3><p class="small" style="margin-top:6px">Six steps across four interfaces, all on one shared record.</p></div></div>
+<div class="jbar" aria-hidden="true"><i id="jbar"></i></div>
+<div class="jgrid2" id="jgrid">
+<div class="jstep on"><div class="top2"><span class="num">1</span><h4>Customer order</h4></div><p>Table 4 orders from the QR menu.</p><div class="jv2"><div class="ph sh"><div><img src="assets/images/UI-QR-Menu.webp" alt="QR menu" loading="lazy"></div></div></div></div>
+<div class="jstep"><div class="top2"><span class="num">2</span><h4>Owner acceptance</h4></div><p>The owner accepts on their phone.</p><span class="pill ok">Approved · QR acceptance</span><div class="jv2"><div class="ph sh"><div><img src="assets/images/UI-RD-M-Accept.webp" alt="Accept orders" loading="lazy"></div></div></div></div>
+<div class="jstep"><div class="top2"><span class="num">3</span><h4>Kitchen preparation</h4></div><p>Prepared items go to the kitchen; ready-made items to counter packing.</p><div class="jv2"><div class="kd sh"><div class="scr"><div><img src="assets/images/UI-QR-Kitchen-Card.webp" alt="Kitchen display" loading="lazy"></div></div><div class="st"></div></div></div></div>
+<div class="jstep"><div class="top2"><span class="num">4</span><h4>Ready</h4></div><p>The customer's screen says Ready to collect.</p><div class="jv2"><div class="ph sh"><div><img src="assets/images/UI-QR-Ready.webp" alt="Ready" loading="lazy"></div></div></div></div>
+<div class="jstep"><div class="top2"><span class="num">5</span><h4>Payment</h4></div><p>The counter shows “Not paid · do not hand over”.</p><span class="pill si">Simulated payments</span><div class="jv2"><div class="tab sh"><div><img src="assets/images/UI-QR-POS-Pickup.webp" alt="POS pickup, not paid" loading="lazy"></div></div></div></div>
+<div class="jstep"><div class="top2"><span class="num">6</span><h4>Handover</h4></div><p>Only after cash or confirmed UPI.</p><span class="pill ok">Approved · handover rule</span><div class="jv2"><div class="card"><img src="assets/images/crop-UPI-Confirmed.webp" alt="Received, OK to hand over" loading="lazy"></div></div></div>
+</div>
+<details class="rv"><summary>Custom-cake journey: each customer step and the staff action behind it</summary><div class="body"><div class="scards">
+<div><h5>1 · Request</h5><dl><dt>Customer</dt><dd>Sends cake details and date</dd><dt>Screen</dt><dd>Custom cake request</dd><dt>Operations</dt><dd>Manager reviews and quotes</dd><dt>Assumed need</dt><dd>Proof it arrived</dd></dl></div>
+<div><h5>2 · Quote, advance</h5><dl><dt>Customer</dt><dd>Sees quote, pays advance</dd><dt>Screen</dt><dd>Advance payment</dd><dt>Operations</dt><dd>UPI opens after approval</dd><dt>Assumed need</dt><dd>Price before paying</dd></dl></div>
+<div><h5>3 · To kitchen</h5><dl><dt>Customer</dt><dd>Sees it confirmed</dd><dt>Screen</dt><dd>Cake status</dd><dt>Operations</dt><dd>Card reaches the kitchen</dd><dt>Assumed need</dt><dd>Date is booked</dd></dl></div>
+<div><h5>4 · Preparation</h5><dl><dt>Customer</dt><dd>Tracks order and payment</dd><dt>Screen</dt><dd>Order tracking</dd><dt>Operations</dt><dd>Baker updates; stock by hand</dd><dt>Assumed need</dt><dd>When it's ready</dd></dl></div>
+<div><h5>5 · Pickup</h5><dl><dt>Customer</dt><dd>Pays balance, collects</dd><dt>Screen</dt><dd>POS balance</dd><dt>Operations</dt><dd>Cashier confirms; handover after</dd><dt>Assumed need</dt><dd>Quick, clear pickup</dd></dl></div>
+</div><p class="cap">Assumed needs are working assumptions, to be validated.</p></div></details>
+</div>
+</div></section>
+
+<!-- 6 SYSTEM -->
+<section class="band" id="c6"><div class="wrap">
+<div class="chead rv"><div><div class="n"><b>The system</b><i></i></div><h2>Four interfaces, one shared record.</h2></div><p class="lead">Not four apps: one system with four windows onto the same data. Actions and visibility are controlled by role.</p></div>
+<div class="eco2 rv" aria-label="Four interfaces connected through one shared order record">
+<svg class="xsvg" viewBox="0 0 1000 640" aria-hidden="true"><defs><radialGradient id="xglow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#B85C38" stop-opacity=".16"/><stop offset="1" stop-color="#B85C38" stop-opacity="0"/></radialGradient></defs><circle cx="500" cy="320" r="210" fill="url(#xglow)"/><path class="xl xl1" pathLength="1" d="M300 150 C352 150 352 268 404 272"/><circle class="xd" r="4.5"><animateMotion dur="3.6s" begin="0.3s" repeatCount="indefinite" path="M300 150 C352 150 352 268 404 272"/></circle><circle class="xd o" r="3.5"><animateMotion dur="3.6s" begin="2.1s" repeatCount="indefinite" path="M300 150 C352 150 352 268 404 272" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/></circle><path class="xl xl2" pathLength="1" d="M700 150 C648 150 648 268 596 272"/><circle class="xd" r="4.5"><animateMotion dur="3.6s" begin="0.6s" repeatCount="indefinite" path="M700 150 C648 150 648 268 596 272"/></circle><circle class="xd o" r="3.5"><animateMotion dur="3.6s" begin="2.4s" repeatCount="indefinite" path="M700 150 C648 150 648 268 596 272" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/></circle><path class="xl xl3" pathLength="1" d="M300 490 C352 490 352 372 404 368"/><circle class="xd" r="4.5"><animateMotion dur="3.6s" begin="0.8999999999999999s" repeatCount="indefinite" path="M300 490 C352 490 352 372 404 368"/></circle><circle class="xd o" r="3.5"><animateMotion dur="3.6s" begin="2.7s" repeatCount="indefinite" path="M300 490 C352 490 352 372 404 368" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/></circle><path class="xl xl4" pathLength="1" d="M700 490 C648 490 648 372 596 368"/><circle class="xd" r="4.5"><animateMotion dur="3.6s" begin="1.2s" repeatCount="indefinite" path="M700 490 C648 490 648 372 596 368"/></circle><circle class="xd o" r="3.5"><animateMotion dur="3.6s" begin="3.0s" repeatCount="indefinite" path="M700 490 C648 490 648 372 596 368" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/></circle></svg>
+<div class="xcard x1" data-n="1" style="left:0;top:0"><div class="xprev"><span class="xbar"><i></i><i></i><i></i></span><img src="assets/images/UI-WEB-01-Home.webp" alt="" loading="lazy"></div><div class="xtxt"><span class="xrole">Customers</span><h4>Website and table QR</h4><p>Customers create and track orders</p></div></div>
+<div class="xcard x2" data-n="2" style="right:0;top:0"><div class="xprev"><span class="xbar"><i></i><i></i><i></i></span><img src="assets/images/UI-DSH-01-Overview.webp" alt="" loading="lazy"></div><div class="xtxt"><span class="xrole">Owners and managers</span><h4>Owner and manager dashboard</h4><p>Review, accept, run the business</p></div></div>
+<div class="xcard x3" data-n="3" style="left:0;bottom:0"><div class="xprev"><span class="xbar"><i></i><i></i><i></i></span><img src="assets/images/UI-POS-01-Sell.webp" alt="" loading="lazy"></div><div class="xtxt"><span class="xrole">POS staff</span><h4>POS for the counter</h4><p>Bill, pack, hand over</p></div></div>
+<div class="xcard x4" data-n="4" style="right:0;bottom:0"><div class="xprev"><span class="xbar"><i></i><i></i><i></i></span><img src="assets/images/UI-KIT-01-Queue.webp" alt="" loading="lazy"></div><div class="xtxt"><span class="xrole">Kitchen staff</span><h4>Kitchen display</h4><p>Prepare and mark Ready</p></div></div>
+<span class="xchip c1">Order confirmed · photo attached</span><span class="xchip c2">UPI confirmed</span><span class="xchip c3">Balance settled</span><span class="xchip c4">Ready</span>
+<div class="xhub"><span class="xpulse" aria-hidden="true"></span><div class="xhin"><span class="xk">One source of truth</span><h3>Shared order record</h3><ul><li><i class="d1"></i>Source channel</li><li><i class="d2"></i>Order status</li><li><i class="d3"></i>Payment status</li></ul></div></div>
+</div>
+<div class="recs rv"><span>Orders</span><span>Payments</span><span>Products</span><span>Stock</span><span>Recipes</span><span>Production batches</span><span>Tables</span><span>Staff roles</span></div>
+<p class="cap" style="text-align:center">Shared records behind every interface</p>
+<div class="who rv"><div><b>Customers</b><p>Create and track orders</p></div><div><b>Owners and managers</b><p>Review and accept orders</p></div><div><b>POS staff</b><p>Handle billing and handover</p></div><div><b>Kitchen staff</b><p>Update preparation status</p></div></div>
+<div class="rules3 rv"><div><span class="pill ok">Approved</span><p>Table QR orders are accepted by an owner or manager before the kitchen.</p></div><div><span class="pill pv">Provisional</span><p>Website orders follow the same acceptance step as table QR orders.</p></div><div><span class="pill un">Unresolved</span><p>Whether cashiers may accept website orders. In the prototype they see status but cannot accept.</p></div></div>
+<details class="rv"><summary>Retrospective service blueprint · table QR order</summary><div class="body"><div class="scards">
+<div><h5>1 · Scan, order</h5><dl><dt>Customer</dt><dd>Scans table QR, orders</dd><dt>Frontstage</dt><dd>QR menu</dd><dt>Backstage</dt><dd>Joins Accept orders</dd><dt>Support</dt><dd>Order record, source QR</dd></dl></div>
+<div><h5>2 · Acceptance</h5><dl><dt>Customer</dt><dd>Sees pending status</dd><dt>Frontstage</dt><dd>Order placed</dd><dt>Backstage</dt><dd>Owner or manager accepts</dd><dt>Support</dt><dd>Status: accepted</dd></dl></div>
+<div><h5>3 · Prepare, pack</h5><dl><dt>Customer</dt><dd>Sees it being prepared</dd><dt>Frontstage</dt><dd>Order status</dd><dt>Backstage</dt><dd>Kitchen makes; counter packs</dd><dt>Support</dt><dd>Kitchen display, packing list</dd></dl></div>
+<div><h5>4 · Pay</h5><dl><dt>Customer</dt><dd>Pays by UPI or cash</dd><dt>Frontstage</dt><dd>UPI payment or POS</dd><dt>Backstage</dt><dd>Staff confirm UPI; no retry while pending</dd><dt>Support</dt><dd>Payment status (simulated)</dd></dl></div>
+<div><h5>5 · Pickup</h5><dl><dt>Customer</dt><dd>Collects at the counter</dd><dt>Frontstage</dt><dd>Ready to collect</dd><dt>Backstage</dt><dd>Handover after cash or confirmed UPI</dd><dt>Support</dt><dd>Closed; day-end report</dd></dl></div>
+</div><p class="cap">Drawn after the prototype was built to explain the approved rules, not produced during research.</p></div></details>
+<div class="pills rv" style="margin-top:16px"><span class="pill">Built · information architecture</span><span class="pill ok">Approved · role access rules</span><span class="pill pv">Provisional · website acceptance</span><span class="pill pv">Provisional · manager access to new modules</span><span class="pill un">Unresolved · cashier acceptance</span></div>
+</div></section>
+
+<!-- 11 DESIGN SYSTEM -->
+<section class="band off" id="c11"><div class="wrap">
+<div class="chead rv"><div><div class="n"><b>Design system</b><i></i></div><h2>Warm enough for a bakery, clear enough for rush hour.</h2></div><p class="lead">One set of tokens and components behind all 134 high-fidelity UI boards. Warm brand colours carry the bakery; four status colours carry the operations, and every status also has an icon and a word.</p></div>
+
+<div class="dsx">
+<div class="dsb rv"><p class="dlab">01 · Colour</p>
+<div class="brandsw">
+<div style="background:#B85C38;color:#fff"><b>Burnt Terracotta</b><span>#B85C38 · primary action, active nav</span></div>
+<div style="background:#713F2D;color:#fff"><b>Deep Cocoa</b><span>#713F2D · hover, links</span></div>
+<div style="background:#34312E;color:#fff"><b>Ink</b><span>#34312E · text</span></div>
+<div style="background:#F7F2E9;color:#34312E"><b>Warm Cream</b><span>#F7F2E9 · website and POS ground</span></div>
+<div style="background:#E8D6C5;color:#34312E"><b>Sand</b><span>#E8D6C5 · dividers, quiet fills</span></div>
+</div>
+<div class="statsw">
+<div><span class="bd" style="background:#E6F4EC;color:#1F7A4D">✓ Paid</span><small>Success #1F7A4D</small></div>
+<div><span class="bd" style="background:#FCF1DC;color:#8A5300">◷ Awaiting confirmation</span><small>Warning #8A5300</small></div>
+<div><span class="bd" style="background:#FDECEA;color:#B42318">⚠ Do not hand over</span><small>Critical #B42318</small></div>
+<div><span class="bd" style="background:#E8F0FA;color:#1D5FA8">ℹ In preparation</span><small>Info #1D5FA8</small></div>
+</div></div>
+
+<div class="dsb rv"><p class="dlab">02 · Typography</p>
+<div class="typex">
+<div class="tspec"><div class="aa" style="font-family:Manrope,sans-serif">Aa</div><div><b style="font-family:Manrope,sans-serif">Manrope</b><p>Interface · dashboard, POS, kitchen</p>
+<div class="wts" style="font-family:Manrope,sans-serif"><span style="font-weight:500">Medium 500</span><span style="font-weight:600">Semibold 600</span><span style="font-weight:700">Bold 700</span><span style="font-weight:800">Extrabold 800</span></div></div></div>
+<div class="tspec"><div class="aa" style="font-family:Fraunces,Georgia,serif;font-weight:600">Aa</div><div><b style="font-family:Fraunces,Georgia,serif;font-weight:600">Fraunces</b><p>Display · customer website headlines only</p><div style="font:600 22px/1.2 Fraunces,Georgia,serif;margin-top:10px">Baked this morning</div></div></div>
+</div>
+<div class="tscale" style="font-family:Manrope,sans-serif">
+<div><span style="font:800 32px/1 Manrope,sans-serif">Due 5:00 PM</span><small>Kitchen due · 32 / 800</small></div>
+<div><span style="font:700 24px/1.2 Manrope,sans-serif">Overview</span><small>Page title · 24 / 700</small></div>
+<div><span style="font:700 18px/1.3 Manrope,sans-serif">Needs attention</span><small>Card title · 18 / 700</small></div>
+<div><span style="font:500 16px/1.4 Manrope,sans-serif">Vegetable puff · ₹25</span><small>POS body · 16 / 500</small></div>
+<div><span style="font:500 14px/1.4 Manrope,sans-serif">Ready since 4:55 PM</span><small>Dashboard body · 14 / 500</small></div>
+<div><span style="font:600 13px/1.3 Manrope,sans-serif">CATALOGUE</span><small>Label · 13 / 600</small></div>
+</div></div>
+
+<div class="dsb rv"><p class="dlab">03 · Radius and shadow</p>
+<div class="foundx two">
+<div><h4>Radius</h4><div class="rdx"><i style="border-radius:6px"></i><i style="border-radius:10px"></i><i style="border-radius:12px"></i><i style="border-radius:999px;width:64px"></i></div><p>6 inputs · 10 cards · 12 POS and kitchen · pill badges.</p></div>
+<div><h4>Shadow</h4><div class="shx"><i style="box-shadow:0 1px 2px rgba(52,49,46,.06);border:1px solid #E8D6C5"></i><i style="box-shadow:0 12px 32px rgba(52,49,46,.16)"></i></div><p>A soft resting card, and a deeper overlay for dialogs only.</p></div>
+</div></div>
+
+<div class="dsb rv"><p class="dlab">04 · Components</p>
+<div class="compx" style="font-family:Manrope,sans-serif">
+<div><h4>Buttons</h4><div class="rowx"><span class="bx" style="background:#B85C38;color:#fff">＋ New order</span><span class="bx" style="background:#fff;color:#34312E;border:1.5px solid #9C8676">Check</span><span class="bx" style="background:#713F2D;color:#fff">Cash</span></div><p>Primary, secondary, dark. 44 px tall.</p></div>
+<div><h4>Input field</h4><span class="lbx">Pickup time</span><span class="ix">5:00 PM, 30 Nov</span><p>1.5 px control border, 6 px radius.</p></div>
+<div><h4>Card</h4><div class="cx"><small>Confirmed sales today</small><b>₹18,450</b><small>Cash ₹7,920 · UPI ₹10,530</small></div></div>
+<div><h4>Navigation</h4><div class="nx"><span class="on">Overview</span><span>Orders</span><span>Awaiting payments <em>2</em></span><span>Accept orders <em>2</em></span></div></div>
+<div class="wide"><h4>Order row</h4><div class="orx"><div><b>Order A-1042 · Black Forest cake 2 kg</b><small>Ready since 4:55 PM · pickup 5:00 PM</small></div><span class="bd" style="background:#E6F4EC;color:#1F7A4D">✓ Ready</span><span class="bd" style="background:#FCF1DC;color:#8A5300">◷ Not paid</span></div><p>Order status and payment status always appear as two separate badges.</p></div>
+</div></div>
+
+
+</div>
+</div></section>
+
+<!-- 7 DECISIONS -->
+<section class="band" id="c7"><div class="wrap">
+<div class="chead rv" style="margin-bottom:8px"><div><div class="n"><b>Five design decisions</b><i></i></div><h2>The rules that hold the system together.</h2></div><p class="lead">Most of the design work was about rules every screen had to obey.</p></div>
+
+<article class="dec rv"><div><span class="num">01</span><h3>One order record for every channel.</h3><dl class="cdr"><div><dt>Challenge</dt><dd>Orders lived on pads, phones and a whiteboard; some never reached the kitchen.</dd></div><div><dt>Decision</dt><dd>Every order from any channel becomes one record, tagged with its source.</dd></div><div><dt>Why</dt><dd>Copying was where orders got lost. One record removes the copy step.</dd></div></dl><div class="pills"><span class="pill ok">Approved</span><span class="pill">Built</span></div></div>
+<figure class="dvis" style="margin:0"><div class="lap sh"><div class="scr"><div><img src="assets/images/UI-D-Orders.webp" alt="Orders list with source column" loading="lazy"></div></div><div class="base"></div></div><figcaption class="cap">Dashboard orders · every channel in one list</figcaption></figure></article>
+
+<article class="dec r rv"><div><span class="num">02</span><h3>Order status and payment status are separate.</h3><dl class="cdr"><div><dt>Challenge</dt><dd>An order could be ready but unpaid, or paid in advance but not started.</dd></div><div><dt>Decision</dt><dd>Two independent statuses, side by side, on every interface.</dd></div><div><dt>Why</dt><dd>Kitchen progress and money move on different clocks.</dd></div></dl><div class="pills"><span class="pill ok">Approved</span><span class="pill">Built</span></div></div>
+<figure class="dvis" style="margin:0;display:flex;justify-content:center;gap:20px;align-items:flex-end"><div class="ph sh" style="width:min(240px,46%)"><div><img src="assets/images/UI-RW-M-Tracking.webp" alt="Tracking: being packed, not paid yet" loading="lazy"></div></div><div style="width:min(380px,56%)"><div class="shot sh"><img src="assets/images/d2b.webp" alt="Staff orders list with separate order status and payment columns" loading="lazy"></div><p class="cap">Staff view · dashboard orders</p></div></figure></article>
+
+<article class="dec rv" style="grid-template-columns:minmax(0,1fr)"><div style="display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px)" class="d3h"><div><span class="num">03</span><h3>No handover until payment is confirmed.</h3><div class="pills"><span class="pill ok">Approved</span><span class="pill si">Simulated payments</span></div></div><dl class="cdr"><div><dt>Challenge</dt><dd>A customer shows “Success”, the sound box is silent, and a screenshot can't be checked.</dd></div><div><dt>Decision</dt><dd>Unconfirmed UPI never counts. Hand over only after cash or confirmed UPI. Online UPI opens after acceptance; retry is hidden while pending.</dd></div><div><dt>Why</dt><dd>Removes guesswork and blame, and keeps day-end totals honest.</dd></div></dl></div>
+<div class="tri dvis" style="margin-top:28px"><figure style="margin:0"><div class="shot"><img src="assets/images/crop-UPI-Awaiting.webp" alt="Do not hand over" loading="lazy"></div><p>Awaiting · do not hand over</p></figure><figure style="margin:0"><div class="shot"><img src="assets/images/crop-UPI-Confirmed.webp" alt="Received, OK to hand over" loading="lazy"></div><p>Confirmed by staff · hand over</p></figure><figure style="margin:0"><div class="shot"><img src="assets/images/crop-UPI-Not-Received.webp" alt="Not received" loading="lazy"></div><p>Not received · retry or cash</p></figure></div></article>
+
+<article class="dec r rv"><div><span class="num">04</span><h3>Table QR orders are accepted before the kitchen.</h3><dl class="cdr"><div><dt>Challenge</dt><dd>Orders placed without staff could reach the kitchen when an item is sold out.</dd></div><div><dt>Decision</dt><dd>Accepted items route themselves: prepared to the kitchen, ready-made to counter packing.</dd></div></dl>
+<ul class="stages3" style="margin-top:16px"><li><span class="pill ok">Approved</span>Table QR waits for an owner or manager</li><li><span class="pill pv">Provisional</span>Website follows the same step</li><li><span class="pill un">Unresolved</span>Whether cashiers may accept</li></ul></div>
+<figure class="dvis duo" style="margin:0"><div class="kd sh"><div class="scr"><div><img src="assets/images/UI-QR-Kitchen-Card.webp" alt="Accepted QR order on the kitchen display" loading="lazy"></div></div><div class="st"></div></div><div class="ph sh"><div><img src="assets/images/UI-RD-M-Accept.webp" alt="Accept orders on the owner's phone" loading="lazy"></div></div></figure></article>
+
+<article class="dec rv"><div><span class="num">05</span><h3>Stock moves when a batch is completed.</h3><dl class="cdr"><div><dt>Challenge</dt><dd>Deducting ingredients at every sale is wrong for items baked earlier in batches.</dd></div><div><dt>Decision</dt><dd>Raw materials and finished goods are separate. A sale reduces finished goods; ingredients are deducted at batch completion. Custom cakes are adjusted by hand.</dd></div><div><dt>Why</dt><dd>It mirrors how a bakery works: bake first, sell later.</dd></div></dl>
+<div class="stock"><span>Raw materials</span><i>→</i><span>Batch completed</span><i>→</i><span>Finished goods</span><i>→</i><span>POS sale</span></div>
+<div class="pills"><span class="pill ok">Approved</span><span class="pill">Built</span><span class="pill as">Placeholder recipe quantities and costs</span></div></div>
+<figure class="dvis" style="margin:0"><div class="kd sh"><div class="scr"><div><img src="assets/images/UI-Kitchen-Batch-Complete.webp" alt="Completing a production batch" loading="lazy"></div></div><div class="st"></div></div><figcaption class="cap">Kitchen display · the moment stock moves</figcaption></figure></article>
+</div></section>
+
+<!-- 8 INTERFACES -->
+<section class="band off" id="c8"><div class="wrap">
+<div class="chead rv" style="margin-bottom:8px"><div><div class="n"><b>The four interfaces</b><i></i></div><h2>Each screen designed for where it's used.</h2></div><div><p class="lead">Real screens from the prototype. Names, prices and quantities are fictional sample data.</p></div></div>
+<div class="rel rv"><span><b>1</b>Customer website and table QR</span><i>→</i><span><b>2</b>Owner and manager dashboard</span><i>→</i><span><b>3</b>POS and cashier</span><i>→</i><span><b>4</b>Kitchen display</span><em>All four read the same order record. What each person can see and do depends on their role.</em></div>
+
+<article class="ifc rv"><div class="ivis"><div class="lap sh"><div class="scr"><div class="swap" data-swap><img class="on" src="assets/images/UI-WEB-01-Home.webp" alt="Website home" loading="lazy"><img src="assets/images/UI-W-Custom-Cake.webp" alt="Custom cake request" loading="lazy"></div></div><div class="base"></div></div><div class="ov ph sh"><div class="swap" data-swap><img class="on" src="assets/images/UI-RW-M-Home.webp" alt="Website on a phone" loading="lazy"><img src="assets/images/UI-QR-Menu.webp" alt="Table QR menu" loading="lazy"></div></div></div>
+<div><p class="lab">Customer</p><h3>Website and table QR</h3><p class="lead">Browse fresh bakes, order for pickup or from your table, request a custom cake with a photo, and track the order.</p><ul class="feat"><li>Order for pickup</li><li>Custom cake with reference photo</li><li>Table QR ordering</li><li>Order and payment side by side</li></ul></div></article>
+
+<article class="ifc r rv"><div class="ivis"><div class="lap sh"><div class="scr"><div class="swap" data-swap><img class="on" src="assets/images/UI-DSH-01-Overview.webp" alt="Dashboard overview" loading="lazy"><img src="assets/images/UI-D-Orders.webp" alt="Orders" loading="lazy"><img src="assets/images/UI-D-Inv-Raw.webp" alt="Raw materials" loading="lazy"></div></div><div class="base"></div></div><div class="ov ph sh"><div><img src="assets/images/UI-RD-M-Overview.webp" alt="Mobile overview" loading="lazy"></div></div></div>
+<div><p class="lab">Owner and manager</p><h3>Dashboard</h3><p class="lead">One overview of confirmed sales, orders waiting, unconfirmed UPI, low stock and today's production.</p><ul class="feat"><li>Orders and acceptance</li><li>Catalogue and inventory</li><li>Recipes and production</li><li>Tables, QR and reports</li><li>Day-end closing</li></ul></div></article>
+
+<article class="ifc rv"><div class="ivis"><div class="tab sh"><div class="swap" data-swap><img class="on" src="assets/images/UI-POS-01-Sell.webp" alt="POS sell" loading="lazy"><img src="assets/images/UI-POS-Packing.webp" alt="Packing" loading="lazy"><img src="assets/images/UI-QR-POS-Pickup.webp" alt="Pickup and handover" loading="lazy"></div></div></div>
+<div><p class="lab">Counter</p><h3>POS</h3><p class="lead">A tablet built for rush hour: photo tiles with Veg and Egg marks, cash with change, and an explicit UPI “awaiting confirmation” state.</p><ul class="feat"><li>Photo tiles, Veg and Egg</li><li>Cash and UPI states</li><li>Online order packing</li><li>Portrait mode</li></ul>
+<div class="note"><b>Outage:</b> pre-numbered paper bills. Sales are recorded by hand, then entered and reconciled after the system reconnects. Closing stays blocked until every bill is accounted for. Offline sales on the device are not supported.</div>
+<div class="strip" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="shot"><img src="assets/images/UI-POS-Paper-Bills.webp" alt="Paper bill entry" loading="lazy"></div><div class="shot"><img src="assets/images/UI-POS-Packing.webp" alt="Packing online orders" loading="lazy"></div></div></div></article>
+
+<article class="ifc r rv"><div class="ivis"><div class="kd sh"><div class="scr"><div class="swap" data-swap><img class="on" src="assets/images/UI-KIT-01-Queue.webp" alt="Kitchen queue" loading="lazy"><img src="assets/images/UI-QR-Kitchen-Card.webp" alt="QR order card" loading="lazy"><img src="assets/images/UI-Kitchen-Batch-Complete.webp" alt="Batch completion" loading="lazy"></div></div><div class="st"></div></div></div>
+<div><p class="lab">Kitchen</p><h3>Kitchen display</h3><p class="lead">A large-type kitchen queue designed for quick reading during production, with due times, urgency, reference photos and one-tap status updates.</p><ul class="feat"><li>Large-type queue</li><li>Reference photos</li><li>One-tap Ready</li><li>Production batches</li></ul></div></article>
+<div class="pills rv"><span class="pill">Built</span><span class="pill ok">Approved</span><span class="pill as">Sample data</span></div>
+</div></section>
+
+<!-- 9 RESPONSIVE -->
+<section class="band" id="c9"><div class="wrap">
+<div class="chead rv"><div><div class="n"><b>Responsive design and roles</b><i></i></div><h2>Rearranged for each device, not shrunk.</h2></div><p class="lead">Designed for each real device first, then adapted: bottom tabs on the mobile dashboard, an icon rail on tablet, a portrait POS. The dashboard went desktop-first, a pivot from early phone-first wireframes.</p></div>
+<div class="line rv">
+<figure><div class="lap sh"><div class="scr"><div><img src="assets/images/UI-DSH-01-Overview.webp" alt="Overview, desktop" loading="lazy"></div></div><div class="base"></div></div><figcaption class="cap">Desktop · 1440</figcaption></figure>
+<figure><div class="tab sh"><div><img src="assets/images/UI-RD-T-Overview.webp" alt="Overview, tablet" loading="lazy"></div></div><figcaption class="cap">Tablet · 1024</figcaption></figure>
+<figure><div class="ph sh"><div><img src="assets/images/UI-RD-M-Overview.webp" alt="Overview, phone" loading="lazy"></div></div><figcaption class="cap">Phone · 390</figcaption></figure>
+</div>
+<div class="resp2">
+<div class="rv"><h3>Navigation changes by role</h3><div class="rolecols"><div><b>Owner</b>Sees everything</div><div><b>Manager</b>Sees locked items they may be authorised for later</div><div><b>Cashier</b>Read-only orders and the POS</div><div><b>Kitchen</b>Fixed screen by design</div></div>
+<p style="margin-top:22px;font-size:15.5px;color:var(--ink2)">In the revised mobile catalogue, four product prices are visible above the fold, compared with two in the earlier design. This is a design comparison, not a measured user outcome.</p>
+<div class="pills" style="margin-top:16px"><span class="pill">Built</span><span class="pill ok">Approved</span><span class="pill pv">Provisional · manager access to new modules</span></div></div>
+<div class="pair2 rv d1"><figure style="margin:0"><div class="ph sh"><div><img src="assets/images/UI-RW-M-Catalogue.webp" alt="Mobile catalogue" loading="lazy"></div></div><figcaption class="cap">Catalogue · 390</figcaption></figure><figure style="margin:0"><div class="tab p sh"><div><img src="assets/images/UI-RPOS-P-Sell.webp" alt="POS portrait" loading="lazy"></div></div><figcaption class="cap">POS portrait · 768</figcaption></figure></div>
+</div>
+</div></section>
+
+<!-- 10 PROTOTYPE -->
+<section class="band off" id="c10"><div class="wrap">
+<div class="chead rv"><div><div class="n"><b>Interactive prototype</b><i></i></div><h2>Nine journeys you can click through, three you can play.</h2></div><div><p class="lead">An interactive high-fidelity prototype: 134 high-fidelity UI boards linked into clickable journeys, plus three stateful simulators. Payments are simulated.</p><div class="pills" style="margin-top:14px"><span class="pill">Interactive high-fidelity prototype</span><span class="pill si">Simulated</span></div></div></div>
+<div class="verify rv"><div><b>3,086</b>links across the prototype, none broken</div><div><b>9 of 9</b>journeys connected end to end</div><div><b>3 of 3</b>simulators respond to input, tested in the real viewer</div><div class="no"><b>Not built</b>Backend, database and payment gateway. Other screens are clickable static states.</div></div>
+<div class="proto">
+<div class="rv"><div class="shot sh" style="aspect-ratio:16/10"><img src="assets/images/UI-START-Journeys.webp" alt="Journey index board of the prototype" loading="lazy"></div><p class="cap">The prototype's journey index</p></div>
+<ol class="jl rv d1"><li>Website orders</li><li>Custom cakes</li><li>Table QR</li><li>POS sales</li><li>Kitchen to counter</li><li>Stock and production</li><li>Owner overview</li><li>Outage reconciliation</li><li>UPI payment</li></ol>
+</div>
+<div class="sims">
+<article class="sim rv"><div class="demo"><div class="tab sh"><div class="swap" data-swap data-label="pos"><img class="on" src="assets/images/UI-POS-01-Sell.webp" alt="Cart" data-s="Build the cart" loading="lazy"><img src="assets/images/UI-QR-POS-Pickup.webp" alt="Not paid" data-s="Not paid · do not hand over" loading="lazy"></div></div></div><p class="state" data-state="pos">Build the cart</p><h4>Counter sale</h4><p class="small">Build a cart, then pay by cash or UPI.</p></article>
+<article class="sim rv d1"><div class="demo"><div class="ph sh"><div class="swap" data-swap data-label="upi"><img class="on" src="assets/images/UI-PAY-M-Method.webp" alt="Choose method" data-s="Choose method" loading="lazy"><img src="assets/images/UI-PAY-M-Pending.webp" alt="Pending" data-s="Pending · not paid" loading="lazy"><img src="assets/images/UI-PAY-M-Verifying.webp" alt="Verifying" data-s="Verifying with the bank" loading="lazy"><img src="assets/images/UI-PAY-M-Success.webp" alt="Confirmed" data-s="Confirmed" loading="lazy"><img src="assets/images/UI-PAY-M-Failed.webp" alt="Failed" data-s="Declined · try again" loading="lazy"><img src="assets/images/UI-PAY-M-Timeout.webp" alt="No reply" data-s="No reply · don't pay again" loading="lazy"></div></div></div><p class="state" data-state="upi">Choose method</p><h4>UPI bank reply</h4><p class="small">Choose the bank's answer: confirmed, declined or no reply.</p></article>
+<article class="sim rv d2"><div class="demo"><div class="ph sh"><div class="swap" data-swap data-label="qr"><img class="on" src="assets/images/UI-QR-Placed.webp" alt="Awaiting acceptance" data-s="Customer · awaiting acceptance" loading="lazy"><img src="assets/images/UI-RD-M-Accept.webp" alt="Manager accepts" data-s="Manager · accept" loading="lazy"><img src="assets/images/UI-QR-Ready.webp" alt="Ready" data-s="Customer · ready to collect" loading="lazy"></div></div></div><p class="state" data-state="qr">Customer · awaiting acceptance</p><h4>Table QR, every role</h4><p class="small">Play customer, manager, kitchen and cashier; handover unlocks only after payment.</p></article>
+</div>
+<p class="cap" style="text-align:center">Loops replay real simulator screens.</p>
+<div class="upi rv">
+<figure><div class="ph sh"><div><img src="assets/images/UI-PAY-M-Method.webp" alt="Choose method" loading="lazy"></div></div><figcaption>Choose method</figcaption></figure>
+<figure><div class="ph sh"><div><img src="assets/images/UI-PAY-M-Pending.webp" alt="Pending" loading="lazy"></div></div><figcaption>Pending</figcaption></figure>
+<figure><div class="ph sh"><div><img src="assets/images/UI-PAY-M-Verifying.webp" alt="Verifying" loading="lazy"></div></div><figcaption>Verifying</figcaption></figure>
+<figure><div class="ph sh"><div><img src="assets/images/UI-PAY-M-Success.webp" alt="Confirmed" loading="lazy"></div></div><figcaption>Confirmed</figcaption></figure>
+<figure><div class="ph sh"><div><img src="assets/images/UI-PAY-M-Failed.webp" alt="Failed" loading="lazy"></div></div><figcaption>Failed</figcaption></figure>
+<figure><div class="ph sh"><div><img src="assets/images/UI-PAY-M-Timeout.webp" alt="No reply" loading="lazy"></div></div><figcaption>No reply</figcaption></figure>
+</div>
+<p class="cap" style="text-align:center">Simulated UPI states. Pending and verifying are never counted as paid.</p>
+<div class="u12 rv"><div><span class="pill ok">Approved</span><h4>Pay after acceptance</h4><p>Online UPI opens only once the bakery accepts the order, or after a custom-cake quote, so nobody pays for an order that might be declined.</p></div><div><span class="pill ok">Approved</span><h4>No double payment</h4><p>While a payment is pending or verifying, “Try again” is hidden. It appears only after the bank reports a failure.</p></div></div>
+</div></section>
+
+
+<!-- VALIDATION -->
+<section class="band" id="validation"><div class="wrap">
+<div class="chead rv"><div><div class="n"><b>UX validation and success metrics</b><i></i></div><h2>How BakeFlow will be proven in a real bakery.</h2></div><p class="lead">The plan for testing the design with bakery staff, and the targets proposed for judging it.</p></div>
+<div class="vgrid">
+<div class="rv"><h3>Usability testing approach</h3><p class="small" style="margin-top:6px">Moderated sessions in a working bakery, using the prototype on the real devices: phone, tablet and kitchen screen.</p>
+<div class="roles4"><div><b>Owners</b>Remote acceptance, UPI confirmation, daily sales</div><div><b>Managers</b>Order entry, production batches, stock</div><div><b>Cashiers</b>POS sales, payment states, handover</div><div><b>Kitchen staff</b>Queue, reference photos, Ready, batches</div></div>
+<p class="small" style="margin-top:16px">Observe realistic order and production tasks, ask participants to think aloud, and record difficulties, errors and requests for help.</p></div>
+<div class="rv d1"><h3>Proposed usability testing tasks</h3><ol class="tasks" style="margin-top:16px"><li>Create a walk-in order</li><li>Accept an online or QR order</li><li>Complete a POS sale</li><li>Confirm a UPI payment</li><li>Move an order through kitchen preparation</li><li>Complete a production batch</li><li>Review stock</li><li>Review daily sales</li></ol></div>
+</div>
+<div class="avp rv">
+<div class="act"><span class="k">A · Actual measured results</span><b>None yet</b><p>Results will be reported here after the first study.</p></div>
+<div class="prop"><span class="k">B · Proposed usability targets</span><b>Proposed Usability Targets — Not Yet Measured</b><p>Eight starting points for a first study, to be adjusted after a pilot session.</p></div>
+</div>
+<div class="mcards2 rv">
+<div><b>Order creation time</b><dl><dt>Measures</dt><dd>Seconds from starting to saving a walk-in order</dd><dt>Why it matters</dt><dd>Counter speed decides the queue at rush hour</dd></dl><div class="tgt"><span>Proposed target</span>Under 60 seconds for a three-item walk-in order</div></div>
+<div><b>Order tracking accuracy</b><dl><dt>Measures</dt><dd>Whether the status shown matches the order, across defined test cases</dd><dt>Why it matters</dt><dd>A wrong “Ready” sends customers to the counter early</dd></dl><div class="tgt"><span>Proposed target</span>100% consistency across defined test cases</div></div>
+<div><b>UPI confirmation time</b><dl><dt>Measures</dt><dd>Seconds for staff to confirm a UPI payment</dd><dt>Why it matters</dt><dd>Slow confirmation is when people hand over unpaid</dd></dl><div class="tgt"><span>Proposed target</span>Under 30 seconds<p class="tnote">Subject to real payment integration and testing.</p></div></div>
+<div><b>Task completion rate</b><dl><dt>Measures</dt><dd>Share of the eight tasks finished without help</dd><dt>Why it matters</dt><dd>Shows whether staff can use it without training</dd></dl><div class="tgt"><span>Proposed target</span>At least 80%</div></div>
+<div><b>First-time payment and handover success</b><dl><dt>Measures</dt><dd>Payment and handover tasks completed correctly the first time</dd><dt>Why it matters</dt><dd>Mistakes here cost the bakery money</dd></dl><div class="tgt"><span>Proposed target</span>At least 90% successful first-time completion</div></div>
+<div><b>Premature handover errors</b><dl><dt>Measures</dt><dd>Goods handed over before payment is confirmed</dd><dt>Why it matters</dt><dd>The core rule BakeFlow is designed to enforce</dd></dl><div class="tgt"><span>Proposed target</span>Zero goods handed over before payment confirmation</div></div>
+<div><b>Task efficiency</b><dl><dt>Measures</dt><dd>Task completion time compared with the shortest successful task path</dd><dt>Why it matters</dt><dd>Extra steps add up over a working day</dd></dl><div class="tgt"><span>Proposed target</span>Compared against the shortest successful path; no numeric target until a pilot sets the baseline</div></div>
+<div><b>System Usability Scale (SUS)</b><dl><dt>Measures</dt><dd>SUS questionnaire after each session</dd><dt>Why it matters</dt><dd>Staff will abandon a tool they dislike</dd></dl><div class="tgt"><span>Proposed target</span>To be set after the pilot session</div></div>
+</div>
+<div class="tplan rv"><h3>Future testing plan</h3>
+<ol><li><b>Baseline</b>Time the same tasks with today's paper process</li><li><b>Pilot</b>One session to tune tasks and targets</li><li><b>Test</b>Staff from each of the four roles</li><li><b>Analyse</b>Compare against the targets above</li><li><b>Iterate</b>Fix the biggest problems, then retest</li></ol></div>
+<div class="crit rv" style="grid-template-columns:minmax(0,1fr)">
+<div><h4>Not yet measured</h4><ul><li>Any task, time or error metric</li><li>Satisfaction</li><li>Business outcomes</li></ul></div>
+</div>
+</div></section>
+
+<!-- 12 LIMITATIONS -->
+<section class="band off" id="c12"><div class="wrap">
+<div class="chead rv"><div><div class="n"><b>Limitations, learning and next steps</b><i></i></div><h2>What this prototype proves, and what it doesn't yet.</h2></div><p class="lead">A complete, connected design, not a validated product. The prototype cannot process real bakery operations or live payments: it has no backend, database or payment gateway.</p></div>
+<div class="lim rv">
+<div>Research used a practice scenario; real bakery visits were deferred.</div>
+<div>Personas are working personas, still to be validated.</div>
+<div>UPI is simulated; there is no payment gateway.</div>
+<div>Validation with bakery staff and measured outcome metrics are still to be completed.</div>
+<div>Recipe quantities and costs are placeholders.</div>
+</div>
+<p class="nextv rv">Next: Validate assumptions through bakery field research.</p>
+<div class="route rv">
+<div><b>Visit bakeries</b>Validate workflows with the field guide</div>
+<div><b>Test with staff</b>Run the prototype with bakery staff</div>
+<div><b>Plan the MVP</b>Define the functional scope</div>
+<div><b>Build</b>The required operational functionality</div>
+<div><b>Pilot</b>Only after implementation</div>
+<div><b>Measure</b>Missed or late orders, acceptance time, unresolved UPI at closing, closing time</div>
+</div>
+<div class="rv" style="margin-top:48px"><h4>Open product decisions before implementation</h4><div class="open"><span>Website order acceptance</span><span>Cashier acceptance</span><span>Manager access to new modules</span><span>Refunds and late changes</span><span>Cancellation reasons</span><span>Supplier payments</span><span>GST fields on bills</span><span>Payment provider</span><span>Sign-in method</span><span>Customer accounts</span></div></div>
+<div class="rv" style="margin-top:56px"><h3>What I learned</h3>
+<div class="learn">
+<div><span class="li"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="16" cy="17" r="5"/><circle cx="32" cy="17" r="5"/><path d="M7 37c1-6 5-9 9-9s8 3 9 9M23 37c1-6 5-9 9-9s8 3 9 9"/></svg></span><em>01</em><h4>Design for every role</h4><p>A bakery isn't one user. I began each feature from the shared order and asked what the owner, manager, cashier and kitchen each need to see and do.</p></div>
+<div><span class="li"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="19" y="19" width="10" height="10" rx="2"/><rect x="5" y="5" width="9" height="9" rx="2"/><rect x="34" y="5" width="9" height="9" rx="2"/><rect x="5" y="34" width="9" height="9" rx="2"/><rect x="34" y="34" width="9" height="9" rx="2"/><path d="M14 14l5 5M34 14l-5 5M14 34l5-5M34 34l-5-5"/></svg></span><em>02</em><h4>One record, four interfaces</h4><p>I mapped the handoffs first as two separate tracks: order status (confirmed, Ready) and payment status (UPI confirmed, balance settled). That kept four interfaces consistent as one system.</p></div>
+<div><span class="li"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6" y="10" width="16" height="8" rx="4"/><rect x="26" y="10" width="16" height="8" rx="4"/><path d="M14 22v8M34 22v8"/><path d="M10 34l4 4 6-7M30 34h8"/></svg></span><em>03</em><h4>Make critical states impossible to miss</h4><p>Clear warnings and visible payment states help prevent premature handover, especially during busy counter operations.</p></div>
+<div><span class="li"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 30h10M32 30h10"/><rect x="18" y="22" width="12" height="16" rx="2"/><path d="M22 22v-4a2 2 0 014 0v4"/><path d="M12 26l4 4-4 4M36 26l4 4-4 4"/></svg></span><em>04</em><h4>Model how a bakery really works</h4><p>Bakeries bake first and sell later, so ingredients are deducted at batch completion and finished goods at the sale.</p></div>
+</div></div>
+<footer><div><b>Elamaran N G</b> · Product Designer</div><div>BakeFlow Product Design Case Study · names and figures in screens are fictional sample data.</div></footer>
+</div></section>
+<script src="script.js"></script>
+</body>
+</html>
